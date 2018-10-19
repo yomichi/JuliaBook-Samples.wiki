@@ -1,1 +1,1 @@
-Welcome to the JuliaBook-Samples wiki!
+# 本の正誤表
