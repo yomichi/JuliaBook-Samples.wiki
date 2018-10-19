@@ -1,0 +1,5 @@
+- p44
+    - 本文中の `whos` -> `varinfo`
+- p71
+    - `rw_1d_stat_main.jl` の14 行目
+        - `randomwalk(num, nsteps, prob=prob)` -> `randomwalk(num, nsteps, prob)`
