@@ -1,5 +1,12 @@
 - p44
     - 本文中の `whos` -> `varinfo`
+- p65
+    - `rw_1d_stat.jl` の 3行目
+        - `parse(ARGS[1])` -> `parse(Int, ARGS[1])`
+    - `rw_1d_stat.jl` の 4行目
+        - `parse(ARGS[1])` -> `parse(Float64, ARGS[2])`
 - p71
+    - `rw_1d_stat_main.jl` の3-5 行目
+        - `parse` の第一引数として型を追加 (順に `Int`, `Int`, `Float64` )
     - `rw_1d_stat_main.jl` の14 行目
         - `randomwalk(num, nsteps, prob=prob)` -> `randomwalk(num, nsteps, prob)`
