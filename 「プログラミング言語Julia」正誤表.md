@@ -5,4 +5,7 @@
 - p.82
 	- `rw_stat.jl` の16行目
          - `0:nstep` -> `1:nstep`
-
+- p.85
+    - 括弧の位置が間違っている
+    	- 誤: `julia> task = Task(() -> (sleep(1); println(now())); 42)`
+        - 正: `julia> task = Task(() -> (sleep(1); println(now()); 42))`
