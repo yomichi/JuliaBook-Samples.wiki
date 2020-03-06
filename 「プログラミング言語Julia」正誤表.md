@@ -9,3 +9,6 @@
     - 括弧の位置が間違っている
     	- 誤: `julia> task = Task(() -> (sleep(1); println(now())); 42)`
         - 正: `julia> task = Task(() -> (sleep(1); println(now()); 42))`
+- p.86
+	- `for i in 1:5` -> `for i in 1:4`
+	- 「5つのタスク」 -> 「４つのタスク」
