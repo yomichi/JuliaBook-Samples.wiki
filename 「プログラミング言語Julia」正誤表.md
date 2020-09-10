@@ -25,5 +25,9 @@
     - スレッド周りを扱う標準ライブラリ `Base.Threads` を `using` しておく
         - もしくは `@threads` などを `Threads.@threads` などに置き換える
 
+- p.93
+    - `Distributed.remotecallremotecall` -> `Distributed.remotecall`
+    - `Distributed.remotecall\_fetch` -> `Distributed.remotecall_fetch`
+
 - p.96
     - 「縮約形さん」 -> 「縮約計算」
