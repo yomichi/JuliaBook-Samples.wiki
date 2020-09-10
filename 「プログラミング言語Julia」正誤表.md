@@ -1,6 +1,8 @@
 他にもなにかありましたら [本レポジトリのIssues](https://github.com/yomichi/JuliaBook-Samples/issues) へとご報告いただけると、大変助かります（他の読者の方々にとっても）。
 
 # 第一版 (2019-12-31)
+- p.7 など
+    - Julia のドキュメントのURL について、 `stable` 部分を `v1.5` などのバージョン情報に変更
 - p.65
     - `readall` 関数は Julia v1 ではなくなっている
 - p.71
