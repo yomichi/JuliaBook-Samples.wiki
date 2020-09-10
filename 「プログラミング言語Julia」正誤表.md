@@ -29,5 +29,8 @@
     - `Distributed.remotecallremotecall` -> `Distributed.remotecall`
     - `Distributed.remotecall\_fetch` -> `Distributed.remotecall_fetch`
 
+- p.95
+    - `RandomChannel` と `remote_do` を用いて `randomwalk_generator` を別プロセスで実行する話では、 `randomwalk_generator` とその内部で使っている `update` とをそのプロセスで定義しておく必要があります。
+
 - p.96
     - 「縮約形さん」 -> 「縮約計算」
