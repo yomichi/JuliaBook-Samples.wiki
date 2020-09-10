@@ -21,5 +21,9 @@
         - たとえば `print_range(Iterators.take(c, 8))` を `join(Iterators.take(c, 8), " ")` に変更
     - 「`join` は第一引数のイテレータをつなげてひとつの文字列を作る関数です。 要素間には第二引数に与えた文字列をはさみます（デフォルトは空文字列）。」
 
+- p.91
+    - スレッド周りを扱う標準ライブラリ `Base.Threads` を `using` しておく
+        - もしくは `@threads` などを `Threads.@threads` などに置き換える
+
 - p.96
     - 「縮約形さん」 -> 「縮約計算」
