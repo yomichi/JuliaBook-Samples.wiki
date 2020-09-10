@@ -1,3 +1,6 @@
+他にもなにかありましたら [本レポジトリのIssues](https://github.com/yomichi/JuliaBook-Samples/issues) へとご報告いただけると、大変助かります（他の読者の方々にとっても）。
+
+# 第一版 (2019-12-31)
 - p.65
     - `readall` 関数は Julia v1 ではなくなっている
 - p.71
@@ -17,3 +20,6 @@
 	- （未定義の）ユーザ定義関数 `print_range` を `Base` にある関数 `join` に変更
         - たとえば `print_range(Iterators.take(c, 8))` を `join(Iterators.take(c, 8), " ")` に変更
     - 「`join` は第一引数のイテレータをつなげてひとつの文字列を作る関数です。 要素間には第二引数に与えた文字列をはさみます（デフォルトは空文字列）。」
+
+- p.96
+    - 「縮約形さん」 -> 「縮約計算」
